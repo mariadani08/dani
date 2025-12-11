@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Maria Dani — IT Support Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; /* deep navy */
+      --card:#0b1220;
+      --accent1:#7c3aed; /* purple */
+      --accent2:#06b6d4; /* teal */
+      --muted:#9aa6b2;
+      --glass: rgba(255,255,255,0.03);
+      --glass-2: rgba(255,255,255,0.02);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial; background: linear-gradient(180deg,var(--bg),#061023 80%); color:#e6eef6}
+    .container{max-width:980px;margin:36px auto;padding:28px;border-radius:16px;background:linear-gradient(180deg,var(--card), rgba(11,18,32,0.6));box-shadow:0 10px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px);}
+
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:112px;height:112px;border-radius:16px;flex:0 0 112px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:30px;color:#08101a;box-shadow:0 6px 18px rgba(12,20,30,0.6)}
+    .name-block{flex:1}
+    h1{margin:0;font-size:28px;letter-spacing:0.4px}
+    .role{margin-top:6px;color:var(--muted);font-weight:600}
+    .contact{margin-top:10px;display:flex;gap:12px;flex-wrap:wrap}
+    .pill{background:var(--glass);padding:8px 12px;border-radius:999px;font-size:13px;color:var(--muted);display:inline-flex;gap:8px;align-items:center}
+
+    main{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:24px}
+    .card{padding:18px;border-radius:12px;background:linear-gradient(180deg,var(--glass),var(--glass-2));}
+    .section-title{display:flex;align-items:center;gap:10px;font-weight:700;margin-bottom:12px}
+    .accent-line{width:44px;height:6px;border-radius:8px;background:linear-gradient(90deg,var(--accent1),var(--accent2))}
+
+    .summary{font-size:15px;line-height:1.5;color:#dbeaf6}
+
+    .job{margin-bottom:14px}
+    .job h3{margin:0;font-size:15px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    .bullets{margin:6px 0 0 16px}
+    .bullets li{margin-bottom:6px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:8px 10px;border-radius:999px;font-size:13px;color:var(--muted);}
+
+    aside .card + .card{margin-top:16px}
+    .cert{font-size:14px;margin-bottom:8px}
+    .lang{display:flex;gap:10px;align-items:center}
+
+    footer{margin-top:20px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media (max-width:880px){main{grid-template-columns:1fr;}.avatar{width:92px;height:92px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">MD</div>
+      <div class="name-block">
+        <h1>Maria Dani <span style="color:var(--accent2);font-weight:700">M</span></h1>
+        <div class="role">IT Support Engineer — Bengaluru, India</div>
+        <div class="contact">
+          <a class="pill" href="mailto:danimicheal33@gmail.com">✉ danimicheal33@gmail.com</a>
+          <a class="pill" href="tel:+919585954929">☎ +91 95859 54929</a>
+          <span class="pill">Location: Bengaluru, India</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <div class="section-title"><div class="accent-line"></div><div>Summary</div></div>
+          <p class="summary">Results-driven IT Support Engineer with over 2 years of experience in Linux system administration, server management, and cloud technologies. Skilled in installation, configuration, and troubleshooting of enterprise systems with a strong background in cybersecurity, virtualization, and data center operations. Adept at optimizing IT infrastructure, implementing endpoint security, and ensuring business continuity through proactive maintenance.</p>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><div class="accent-line"></div><div>Work Experience</div></div>
+
+          <div class="job">
+            <h3>IT Support Engineer — Octel Networks</h3>
+            <div class="meta">Feb 2025 — Present · Bangalore</div>
+            <ul class="bullets">
+              <li>Manage Windows and Linux servers, network configurations, and storage systems.</li>
+              <li>Perform troubleshooting for server-related issues, ensuring 99% uptime.</li>
+              <li>Administer user accounts, security updates, and automation scripts.</li>
+              <li>Implement endpoint and firewall configurations using Fortinet and Microsoft tools.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3>Server Support Engineer — MRPL - Binary Systems</h3>
+            <div class="meta">Jul 2024 — Jan 2025 · Mangalore</div>
+            <ul class="bullets">
+              <li>Installed and configured multiple Linux distributions (RHEL, SUSE, CentOS).</li>
+              <li>Managed file systems, ACLs, and user access controls.</li>
+              <li>Administered virtualization platforms such as VMware vSphere.</li>
+              <li>Provided remote system support and configuration via SSH and VNC.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h3>Server Support Engineer — MRPL - Xaas Infotech</h3>
+            <div class="meta">Jun 2023 — Jun 2024 · Mangalore</div>
+            <ul class="bullets">
+              <li>Migrated RHEL servers to latest versions with enhanced security.</li>
+              <li>Managed network services such as NTP, DHCP, FTP, and SSH.</li>
+              <li>Configured RAID, LVM, and performed backup and recovery operations.</li>
+              <li>Ensured compliance with security policies and documentation standards.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><div class="accent-line"></div><div>Education</div></div>
+          <div class="job">
+            <h3>Bachelor of Engineering — Loyola Institute of Technology & Science</h3>
+            <div class="meta">Graduated 2022 · Thovalai</div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <div class="section-title"><div class="accent-line"></div><div>Skills</div></div>
+          <div class="skills">
+            <div class="skill">RHEL</div>
+            <div class="skill">Ubuntu</div>
+            <div class="skill">Windows Server 2016-2022</div>
+            <div class="skill">DNS</div>
+            <div class="skill">DHCP</div>
+            <div class="skill">Fortigate</div>
+            <div class="skill">Dell Storage</div>
+            <div class="skill">Microsoft Defender</div>
+            <div class="skill">VMware</div>
+            <div class="skill">Hyper-V</div>
+            <div class="skill">vCenter</div>
+            <div class="skill">NTP</div>
+            <div class="skill">LVM</div>
+            <div class="skill">Apache</div>
+            <div class="skill">AWS</div>
+            <div class="skill">Microsoft Azure</div>
+            <div class="skill">Active Directory</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title"><div class="accent-line"></div><div>Professional Qualifications</div></div>
+          <div class="cert">CompTIA Linux+</div>
+          <div class="cert">FCF – Getting Started in Cybersecurity 3.0</div>
+          <div class="cert">Microsoft Defender Introduction</div>
+          <div class="cert">Microsoft Endpoint Management</div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="section-title"><div class="accent-line"></div><div>Languages</div></div>
+          <div class="lang"><div>English — Native / Bilingual</div></div>
+          <div class="lang" style="margin-top:8px"><div>Tamil — Native / Bilingual</div></div>
+        </div>
+
+      </aside>
+    </main>
+
+    <footer>
+      <div>Generated from the resume you uploaded. Want a printable version or a lighter theme?</div>
+    </footer>
+  </div>
+</body>
+</html>
